@@ -1,0 +1,84 @@
+/* Homepage reading sizes; the CV keeps its own A4 typography. */
+body { font-size: 17px; }
+:root { --muted: #59616a; }
+.header-inner, .layout { max-width: 1240px; }
+.layout { grid-template-columns: 260px minmax(0, 1fr); gap: 64px; }
+.wordmark { font-size: 26px; }
+nav { gap: 24px; }
+nav a { font-size: 15px; }
+.profile h1 { font-size: 38px; }
+.profile-role { font-size: 16px; }
+.profile-since { font-size: 14px; }
+.profile-links { gap: 12px; }
+.profile-links a, .profile-cv { font-size: 15px; }
+.profile-links svg { width: 17px; height: 17px; flex-shrink: 0; }
+.profile-links a span:last-child { font-size: 14px; }
+.eyebrow { font-size: 13px; letter-spacing: 1.8px; }
+.intro h2 { font-size: 48px; }
+.intro p:not(.eyebrow) { font-size: 18px; line-height: 1.85; max-width: none; color: var(--muted); }
+.interests { gap: 9px; }
+.interests span { font-size: 14px; padding: 5px 11px; }
+.content-section { padding: 34px 0 40px; }
+.section-heading { flex-wrap: wrap; margin-bottom: 27px; }
+.section-heading h2 { font-size: 30px; }
+.section-index { font-size: 13px; }
+.section-link { font-size: 14px; }
+.publication { grid-template-columns: 76px minmax(0, 1fr); gap: 20px; margin-bottom: 32px; }
+.publication-group-title { font-size: 14px; letter-spacing: 1.2px; margin-bottom: 22px; }
+.publication-group + .publication-group { margin-top: 34px; }
+.venue, .venue strong { font-size: 14px; }
+.publication h4 { font-size: 20px; line-height: 1.6; }
+.authors { font-size: 15px; line-height: 1.8; }
+.paper-link { font-size: 14px; margin-top: 10px; }
+.entry { margin-bottom: 28px; }
+.entry h3 { font-size: 18px; }
+.entry p { font-size: 16px; }
+.entry time, .date { font-size: 14px; }
+.award { grid-template-columns: 65px minmax(0, 1fr); gap: 19px; padding: 19px 0; }
+.award h3 { font-size: 18px; }
+.award p { font-size: 15px; }
+.award-result { font-size: 15px; }
+.cv-panel h2 { font-size: 28px; }
+.cv-panel p, .button { font-size: 15px; }
+.footer { max-width: 1168px; font-size: 14px; }
+.footer-name { font-size: 18px; }
+
+@media (max-width: 1000px) {
+  .header { height: auto; }
+  .header-inner { padding-top: 17px; padding-bottom: 17px; flex-wrap: wrap; gap: 16px 24px; }
+  nav { flex-wrap: wrap; gap: 10px 20px; }
+  .layout { grid-template-columns: 230px minmax(0, 1fr); gap: 36px; }
+  .entry { grid-template-columns: 1fr; gap: 3px; }
+  .intro h2 { font-size: 42px; }
+  .publication { grid-template-columns: 65px minmax(0, 1fr); gap: 15px; }
+  .footer { margin-right: 36px; margin-left: 36px; }
+}
+
+@media (max-width: 640px) {
+  html { scroll-padding-top: 145px; }
+  .header-inner { padding: 15px 24px; }
+  .wordmark { font-size: 24px; }
+  nav { gap: 9px 12px; }
+  nav a { font-size: 14px; }
+  .layout { display: block; padding: 32px 24px 0; }
+  .profile { gap: 0 20px; }
+  .profile h1 { font-size: 34px; }
+  .profile-role { font-size: 15px; }
+  .profile-since { font-size: 14px; line-height: 1.6; }
+  .profile-links { gap: 12px 20px; }
+  .profile-links a { font-size: 15px; }
+  .intro h2 { font-size: 38px; max-width: none; }
+  .intro p:not(.eyebrow) { font-size: 17px; line-height: 1.85; }
+  .eyebrow { font-size: 12px; line-height: 1.8; }
+  .interests span { font-size: 13px; }
+  .section-heading h2 { font-size: 28px; }
+  .section-link { font-size: 14px; }
+  .publication { grid-template-columns: 1fr; gap: 7px; margin-bottom: 30px; }
+  .venue { display: flex; align-items: baseline; gap: 8px; padding: 0; }
+  .publication h4 { font-size: 19px; }
+  .authors { font-size: 15px; }
+  .award { grid-template-columns: 55px minmax(0, 1fr); gap: 14px; }
+  .award h3 { font-size: 17px; }
+  .cv-panel { padding: 22px; }
+  .footer { margin: 0 24px; font-size: 13px; }
+}
