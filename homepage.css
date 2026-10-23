@@ -1,4 +1,8 @@
 /* Homepage reading sizes; the CV keeps its own A4 typography. */
+html {
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+}
 body { font-size: 17px; }
 :root { --muted: #59616a; }
 .header-inner, .layout { max-width: 1240px; }
