@@ -36,6 +36,7 @@ nav a { font-size: 15px; }
 .paper-link { font-size: 14px; margin-top: 10px; }
 .entry { margin-bottom: 28px; }
 .entry h3 { font-size: 18px; }
+.entry-note { font-size: 14px; font-weight: 400; color: var(--muted); }
 .entry p { font-size: 16px; }
 .entry time, .date { font-size: 14px; }
 .award { grid-template-columns: 65px minmax(0, 1fr); gap: 19px; padding: 19px 0; }

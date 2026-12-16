@@ -1,24 +1,703 @@
 <!doctype html>
-<html lang="en">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Curriculum vitae of Yejin Lee, doctoral student in Computer Science at Yonsei University.">
-  <title>Curriculum Vitae · Yejin Lee</title>
-  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="styles.css">
-  <script src="content.js" defer></script>
-</head>
-<body class="cv-body">
-  <div class="cv-toolbar"><a href="index.html">← Back to homepage</a><div style="display:flex;gap:14px;align-items:center;flex-wrap:wrap"><a href="assets/Yejin_Lee_CV.pdf" download>Download PDF ↓</a><button class="button" type="button" data-print>Print / Save as PDF <span aria-hidden="true">↗</span></button></div></div>
-  <main class="cv-document">
-    <header><h1>Yejin Lee</h1><p style="font-size:12px;margin:0 0 12px">Doctoral Student · Computer Science · Yonsei University</p><div class="cv-contact"><a href="mailto:ssgyejin@gmail.com">ssgyejin@gmail.com</a><br><a href="https://github.com/leeyejin1231">GitHub: leeyejin1231</a> &nbsp;·&nbsp; <a href="https://scholar.google.co.kr/citations?user=xAmu99kAAAAJ&amp;hl=ko">Google Scholar</a></div></header>
-    <section><h2>Education</h2><div data-content="cv-education"></div></section>
-    <section><h2>Research topics</h2><p class="cv-research-topics" data-content="research-topics"></p></section>
-    <section><h2>Publications</h2><div data-content="published-publications"></div></section>
-    <section><h2>Work experience</h2><div data-content="experience"></div></section>
-    <section><h2>Honors &amp; awards</h2><div data-content="cv-awards"></div></section>
-  </main>
-  <noscript><p>Please enable JavaScript to view the complete curriculum vitae.</p></noscript>
-</body>
+<html lang="ko">
+	<head>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1" />
+		<meta
+			name="description"
+			content="이예진의 생성형 AI 연구, 추론 효율화·안전성, 온디바이스 AI 및 제품·서비스 개발 경험을 담은 연구·개발 이력서입니다."
+		/>
+		<title>이력서 · 이예진</title>
+		<link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+		<link rel="stylesheet" href="cv.css?v=20261216" />
+		<script src="cv.js?v=20261102" defer></script>
+	</head>
+	<body>
+		<nav class="cv-toolbar" aria-label="이력서 도구">
+			<a href="index.html">← 홈페이지로</a>
+			<div>
+				<a
+					href="assets/Yejin_Lee_CV.pdf?v=20261216-education"
+					download="Yejin_Lee_CV.pdf"
+					>PDF 다운로드 ↓</a
+				>
+				<button type="button" data-print>인쇄 / PDF로 저장 ↗</button>
+			</div>
+		</nav>
+		<main aria-label="이예진 이력서">
+			<div class="cv-page standard-page standard-page-1">
+				<div class="page-content">
+					<header class="cv-header">
+						<p class="document-label">이력서 · Curriculum Vitae</p>
+						<h1>
+							이예진 <span class="english-name">Yejin Lee</span>
+						</h1>
+						<p class="affiliation">
+							연세대학교 컴퓨터과학과 · 석박사통합과정
+						</p>
+						<div class="cv-contact">
+							<a href="mailto:ssgyejin@gmail.com"
+								>ssgyejin@gmail.com</a
+							>
+							<span aria-hidden="true">·</span>
+							<a href="https://github.com/leeyejin1231"
+								>github.com/leeyejin1231</a
+							>
+							<span aria-hidden="true">·</span>
+							<a
+								href="https://scholar.google.co.kr/citations?user=xAmu99kAAAAJ&amp;hl=ko"
+								>Google Scholar</a
+							>
+						</div>
+					</header>
+					<section aria-labelledby="education">
+						<h2 id="education">학력</h2>
+						<article class="entry">
+							<div class="entry-heading">
+								<h3>연세대학교</h3>
+								<span class="date">2024.09 - 현재</span>
+							</div>
+							<p>컴퓨터과학과 · 석박사통합과정</p>
+						</article>
+						<article class="entry">
+							<div class="entry-heading">
+								<h3>성균관대학교 (편입)</h3>
+								<span class="date">2021.02 - 2024.02</span>
+							</div>
+							<p>소프트웨어학과 · 학사</p>
+						</article>
+						<article class="entry">
+							<div class="entry-heading">
+								<h3>한국폴리텍Ⅰ대학 서울정수캠퍼스</h3>
+								<span class="date">2018.03 - 2020.02</span>
+							</div>
+							<p>정보통신시스템학과 · 전문학사</p>
+						</article>
+					</section>
+					<section aria-labelledby="research">
+						<h2 id="research">연구 분야</h2>
+						<ul class="research-details">
+							<li>
+								<strong
+									>확산 언어모델의 병렬 디코딩 및 추론
+									효율화</strong
+								>
+								토큰의 위치/신뢰도와 마스킹 구간 구조를 반영한
+								선택 전략을 설계하고 디코딩 깊이를 분석합니다.
+								LLaDA/Dream 모델에서 생성 품질과 추론 효율 간
+								균형을 평가합니다.
+							</li>
+							<li>
+								<strong
+									>추론 단계의 언어모델 안전성 제어</strong
+								>
+								Denoising/Thinking 과정의 유해 응답 생성과
+								logit를 분석합니다. 파라미터 변경 없이
+								Steering/Remasking/Entropy 기반 개입으로
+								Jailbreak 방어 성능과 정상 응답 및 추론 품질을
+								함께 평가합니다.
+							</li>
+							<li>
+								<strong
+									>문맥 기반 혐오 표현 탐지와 한국어
+									강건성</strong
+								>
+								명시적/암시적 대상과 문맥의 관계를 Attention 및
+								다중 모듈-강화학습으로 모델링합니다. 한국어 표현
+								변형을 반영한 데이터셋을 구축하고 비정형 유해
+								표현에 대한 탐지 강건성을 평가합니다.
+							</li>
+						</ul>
+					</section>
+					<section aria-labelledby="published">
+						<h2 id="published">국제학회 게재 논문</h2>
+						<article class="paper">
+							<h3>
+								<span class="paper-id">[P1]</span>
+								<a
+									href="https://aclanthology.org/2026.acl-long.2104/"
+									>RV-HATE: Reinforced Multi-Module Voting for
+									Implicit Hate Speech Detection</a
+								>
+							</h3>
+							<p class="authors">
+								<strong>Yejin Lee</strong>, Hyeseon An, Yo-Sub
+								Han
+							</p>
+							<p class="paper-meta">
+								ACL 2026 · Main Conference (Long Paper) ·
+								제1저자 ·
+								<a
+									href="https://github.com/leeyejin1231/RV-HATE"
+									>연구 코드 ↗</a
+								>
+							</p>
+							<ul>
+								<li>
+									혐오 표현 데이터셋마다 언어적/문맥적 특성이
+									달라, 고정된 탐지 구조의 일반화 성능이
+									제한되는 문제에 주목
+								</li>
+								<li>
+									서로 다른 특징을 학습하는 전문화 모듈을
+									구성하고, 강화학습으로 데이터셋별 모듈
+									가중치를 최적화한 뒤 Voting으로 최종 예측
+									수행
+								</li>
+								<li>
+									데이터셋 특성에 적응하는 탐지 구조의 성능을
+									평가하고, 모듈별 기여도를 분석하여 판단
+									근거의 해석 가능성 확보
+								</li>
+							</ul>
+						</article>
+						<article class="paper">
+							<h3>
+								<span class="paper-id">[P2]</span>
+								<a
+									href="https://aclanthology.org/2025.emnlp-main.1469/"
+									>AmpleHate: Amplifying the Attention for
+									Versatile Implicit Hate Detection</a
+								>
+							</h3>
+							<p class="authors">
+								<strong>Yejin Lee</strong>, Joonghyuk Hahn,
+								Hyeseon An, Yo-Sub Han
+							</p>
+							<p class="paper-meta">
+								EMNLP 2025 · Main Conference · 제1저자 ·
+								<a
+									href="https://github.com/leeyejin1231/AmpleHate"
+									>연구 코드 ↗</a
+								>
+							</p>
+							<ul>
+								<li>
+									명시적 혐오 단어 없이 대상과 문맥의 관계로
+									표현되는 암시적 혐오 발화 탐지
+								</li>
+								<li>
+									사전학습 NER와 문장 표현으로 명시적/암시적
+									대상을 식별하고, 대상-문맥 Attention 관계를
+									문장 표현에 직접 반영하는 AmpleHate 제안
+								</li>
+								<li>
+									Contrastive Learning 기반 접근법과 탐지
+									성능을 비교하고, Attention 분석을 통해
+									모델의 판단 근거 검증
+								</li>
+							</ul>
+						</article>
+					</section>
+				</div>
+				<footer class="page-footer">
+					<span>이예진 · 이력서</span>
+					<span>1 / 4</span>
+				</footer>
+			</div>
+			<div class="cv-page standard-page standard-page-2">
+				<div class="page-content">
+					<header class="running-header">
+						<span>이예진 · Yejin Lee</span>
+						<span>연구 실적</span>
+					</header>
+					<section aria-labelledby="published-continued">
+<h2 id="published-continued">국제학회 게재 논문<span>계속</span></h2>
+<article class="paper">
+							<h3>
+								<span class="paper-id">[P3]</span>
+								<a href="https://arxiv.org/abs/2604.01604"
+									>CRaFT: Circuit-Guided Refusal Feature
+									Selection via Cross-Layer Transcoders</a
+								>
+							</h3>
+							<p class="authors">
+								Su-Hyeon Kim, Hyundong Jin,
+								<strong>Yejin Lee</strong>, Yo-Sub Han
+							</p>
+							<p class="paper-meta">AAAI 2027 · 공동저자 · arXiv:2604.01604</p>
+							<ul>
+								<li>
+									유해 요청 거부에 관여하는 내부 Feature 간
+									인과적 관계를 분석하고, Cross-Layer
+									Transcoder로 모델 계산을 Sparse Feature
+									Circuit으로 표현
+								</li>
+								<li>
+									Activation 크기 대신 Feature 간 영향력과
+									출력 기여도로 핵심 Refusal Feature를
+									선택하는 CRaFT 제안. 선택된 Feature에 대한
+									개입으로 안전성 메커니즘과 Jailbreak 취약성
+									분석
+								</li>
+							</ul>
+						</article>
+</section>
+<section aria-labelledby="under-review">
+						<h2 id="under-review">
+							심사 중 논문<span>Under Review</span>
+						</h2>
+						<article class="paper">
+							<h3>
+								<span class="paper-id">[S1]</span>
+								<a href="https://arxiv.org/abs/2610.26040"
+									>Balance-Aware Pivot Selection for Parallel
+									Diffusion LLM Decoding</a
+								>
+							</h3>
+							<p class="authors">
+								<strong>Yejin Lee</strong>, Hyundong Jin, Yo-Sub
+								Han
+							</p>
+							<p class="paper-meta">
+								심사 중 · 2026 · 공동제1저자 · arXiv:2610.26040
+							</p>
+							<ul>
+								<li>
+									Confidence 중심 토큰 선택이 토큰의 위치와
+									남은 디코딩 구조를 고려하지 못해 병렬 생성의
+									효율이 제한되는 문제 분석
+								</li>
+								<li>
+									연속된 마스킹 구간의 중앙 토큰을 우선
+									선택하는 Balance-Aware Pivot Decoding(BPD)을
+									제안하고 이론적 디코딩 깊이 분석. Confidence
+									기반 Prefilling과 Threshold 기반 중앙 선택을
+									결합하여 불확실성 반영
+								</li>
+								<li>
+									LLaDA·Dream과 수학 추론·코드 생성·지시 수행
+									벤치마크에서 생성 품질과 추론 효율 간
+									Trade-off 평가
+								</li>
+							</ul>
+						</article>
+						<article class="paper">
+							<h3>
+								<span class="paper-id">[S2]</span>
+								<a href="https://arxiv.org/abs/2605.13043"
+									>Adaptive Steering and Remasking for Safe
+									Generation in Diffusion Language Models</a
+								>
+							</h3>
+							<p class="authors">
+								<strong>Yejin Lee</strong>, Ungsik Kim, Yo-Sub
+								Han
+							</p>
+							<p class="paper-meta">
+								심사 중 · 2026 · 제1저자 · arXiv:2605.13043
+							</p>
+							<ul>
+								<li>
+									반복적 Denoising 중 유해 콘텐츠가 생성되거나
+									후속 단계에 남아 전파되는 Diffusion Language
+									Model의 안전성 취약점 분석
+								</li>
+								<li>
+									생성 상태에 따라 개입 강도를 조절하는
+									Adaptive Safety Steering과 위험 구간을
+									선택적으로 수정하는 Safety-Aware Remasking
+									제안. 초기 응답 탐지 후 생성 토큰과 조건
+									입력 일부를 재마스킹하여 재생성
+								</li>
+								<li>
+									모델 파라미터 변경 없이 추론 시점에
+									개입하고, LLaDA/Dream 모델에서 Jailbreak
+									방어 성능과 정상 응답 품질을 함께 평가
+								</li>
+							</ul>
+						</article>
+						
+						<article class="paper">
+							<h3>
+								<span class="paper-id">[S3]</span>
+								<a href="https://arxiv.org/abs/2601.03662"
+									>How Does the Thinking Step Influence Model
+									Safety? An Entropy-based Safety Reminder for
+									LRMs</a
+								>
+							</h3>
+							<p class="authors">
+								Su-Hyeon Kim, Hyundong Jin,
+								<strong>Yejin Lee</strong>, Yo-Sub Han
+							</p>
+							<p class="paper-meta">
+								심사 중 · 2026 · 공동저자 · arXiv:2601.03662
+							</p>
+							<ul>
+								<li>
+									Large Reasoning Model의 명시적 Thinking
+									과정과 유해 응답 생성 간 관계를 분석하고,
+									Entropy 변화로 개입 시점을 결정하는
+									SafeRemind 제안
+								</li>
+								<li>
+									안전성 문구를 동적으로 삽입하여 파라미터
+									변경 없이 추론 경로를 유도하고, 다양한 추론
+									모델·안전성 벤치마크에서 유해 응답 억제와
+									추론 능력 유지 여부 평가
+								</li>
+							</ul>
+						</article>
+						<article class="paper">
+							<h3>
+								<span class="paper-id">[S4]</span>
+								<a href="https://arxiv.org/abs/2510.10961"
+									>A Unified Benchmark for Detecting, Recovering and Detoxifying Obfuscated Korean Toxicity</a
+								>
+							</h3>
+							<p class="authors">
+								<strong>Yejin Lee</strong>, Su-Hyeon Kim,
+								Hyundong Jin, Dayoung Kim, Yeonsoo Kim, Yo-Sub
+								Han
+							</p>
+							<p class="paper-meta">
+								심사 중 · 제1저자 · arXiv:2510.10961
+							</p>
+							<ul>
+								<li>
+									한국어의 교착어적 특성과 한글 표기 변형을
+									이용한 유해 표현을 분석하고, 실제 변형
+									패턴에 기반한 언어학적 Obfuscation 규칙 설계
+								</li>
+								<li>
+									유해·중립 문장과 변형 표현을 포함하는 한국어
+									데이터셋 KOTOX 구축. 데이터 증강 및 모델
+									학습으로 비정형 유해 표현 탐지와
+									Detoxification 성능, 일반 텍스트 성능 유지
+									여부 검증
+								</li>
+							</ul>
+						</article>
+					</section>
+					<section aria-labelledby="patent">
+						<h2 id="patent">특허</h2>
+						<article class="entry">
+							<h3>
+								다중모듈 강화학습을 통한 암시적 혐오 표현 탐지
+								장치 및 방법
+							</h3>
+							<p class="paper-meta">
+								대한민국 특허 출원 · 출원번호 10-2025-0200617
+							</p>
+							<p>
+								다중 탐지 모듈의 가중치를 강화학습으로
+								최적화하여 암시적 혐오 표현을 판별하는 기술
+							</p>
+						</article>
+					</section>
+				</div>
+				<footer class="page-footer">
+					<span>이예진 · 이력서</span>
+					<span>2 / 4</span>
+				</footer>
+			</div>
+			<div class="cv-page standard-page standard-page-3">
+				<div class="page-content">
+					<header class="running-header">
+						<span>이예진 · Yejin Lee</span>
+						<span>경력 · 활동 · 수상</span>
+					</header>
+					<section aria-labelledby="experience">
+						<h2 id="experience">경력</h2>
+						<article class="experience-entry">
+							<div class="entry-heading">
+								<h3>LG전자</h3>
+								<span class="date">2024.01 - 2024.05</span>
+							</div>
+							<p class="position">연구원 · 임베디드 SW 개발</p>
+							<p class="organization">
+								HA 리빙솔루션 제어연구소 SW개발1팀
+							</p>
+							<ul>
+								<li>
+									차년도 양산 예정 워시타워의 기능 고도화
+									개발에 참여하여 세탁 데이터 분석 및 세탁
+									코스 관련 제어 기능 구현
+								</li>
+								<li>
+									데이터 특성과 분석 결과를 제품 동작 로직에
+									반영하고, 시리얼 통신 로그 분석 및
+									디버깅으로 기능 동작과 오류 원인 분석
+								</li>
+								<li>
+									Test Case 기반 기능 검증으로 구현 기능의
+									정상 동작 여부와 제품 적용 가능성 확인
+								</li>
+							</ul>
+						</article>
+						<article class="experience-entry">
+							<div class="entry-heading">
+								<h3>CROIS</h3>
+								<span class="date">2023.09 - 2023.12</span>
+							</div>
+							<p class="position">
+								AI Research Intern · 제조 공정 이상탐지
+							</p>
+							<ul>
+								<li>
+									제조 설비의 대규모 센서 데이터를 전처리하고
+									전류, 전압, 공압, 용접시간의 분포 및 이상
+									패턴 분석
+								</li>
+								<li>
+									공정 도메인 지식을 활용한 전기 에너지
+									파생변수 설계와 통계 기반 정상/이상 라벨링
+									수행
+								</li>
+								<li>
+									전처리 데이터와 설계한 Feature로 시계열
+									이상탐지 모델을 개발하고 예측 결과 및 성능
+									검증
+								</li>
+							</ul>
+						</article>
+					</section>
+					<section aria-labelledby="activities">
+						<h2 id="activities">주요 활동</h2>
+						<article class="experience-entry">
+							<div class="entry-heading">
+								<h3>NAVER Boostcamp AI Tech 3기</h3>
+								<span class="date">2022.01 - 2022.06</span>
+							</div>
+							<p class="position">NLP 트랙 · 네이버 커넥트재단</p>
+							<ul>
+								<li>
+									KLUE-RoBERTa, KoELECTRA, XLM-RoBERTa를
+									활용한 관계 추출/기계독해 모델 Fine-tuning과
+									성능 평가. 데이터 증강, 하이퍼파라미터 튜닝,
+									앙상블에 따른 성능 변화 분석
+								</li>
+								<li>
+									TF-IDF, BM25, Elasticsearch, DPR Retriever와
+									Reader를 결합한 ODQA 구현. Sparse/Dense
+									Retriever와 Reader 구성별 성능 비교로 검색
+									및 추론 파이프라인 최적화
+								</li>
+							</ul>
+						</article>
+						<article class="experience-entry">
+							<div class="entry-heading">
+								<h3>
+									성균관대학교 - 신한은행 산학협력 프로젝트
+								</h3>
+								<span class="date">2021.05 - 2021.12</span>
+							</div>
+							<p class="position">
+								도메인 특화 NLP · 모바일 앱 리뷰 자동 응답
+							</p>
+							<ul>
+								<li>
+									실제 앱 리뷰를 수집 및 어노테이션하고 데이터
+									분포를 분석하여 도메인 특화 학습 데이터 구축
+								</li>
+								<li>
+									KoELECTRA 리뷰 분류와 KoBART 응답 생성
+									모델을 Fine-tuning하고 전처리/학습/검증/생성
+									결과 분석을 End-to-End로 수행
+								</li>
+							</ul>
+						</article>
+					</section>
+					<section aria-labelledby="awards">
+						<h2 id="awards">수상</h2>
+						<article class="award-entry">
+							<div class="entry-heading">
+								<h3>
+									제3회 K-인공지능 제조데이터 분석 경진대회
+								</h3>
+								<span class="date">2023.11</span>
+							</div>
+							<p class="position">
+								최우수상 (KAIST 총장상) · KAIST · 중소벤처기업부
+								· 스마트제조혁신추진단
+							</p>
+							<ul>
+								<li>
+									MSCRED에 Transformer 기반 Conformer를
+									결합하여 제조 공정의 이상 발생 시점 탐지와
+									원인 분석 모델 개발
+								</li>
+								<li>
+									Signature Matrix 복원 성능을 비교·분석하고,
+									이상 시점 탐지 F1-score 0.74 및 원인 분석
+									Accuracy 0.84 달성.
+								</li>
+							</ul>
+						</article>
+						<article class="award-entry">
+							<div class="entry-heading">
+								<h3>제3회 AI·ICT 창의자율과제 공모전</h3>
+								<span class="date">2023.11</span>
+							</div>
+							<p class="position">
+								5위 · 성균관대학교 · 과학기술정보통신부
+							</p>
+							<ul>
+								<li>
+									시각장애인이 가전제품 조작부와 상태 정보를
+									확인하기 어려운 문제를 스마트폰 카메라
+									인식과 음성 안내로 해결하는 서비스 개발
+								</li>
+								<li>
+									YOLOv5 기반 Object Detection/Instance
+									Segmentation을 Fine-tuning하여 버튼/조작부
+									표시 영역을 인식하고, Flutter 앱에 On-device
+									AI 추론과 TTS 안내 연동
+								</li>
+								<li>
+									실시간 예측을 위한 모델 실행 과정 최적화와
+									객체 인식 성능 평가 수행
+								</li>
+							</ul>
+						</article>
+						<article class="award-entry">
+							<div class="entry-heading">
+								<h3>2023 AI HACKATHON</h3>
+								<span class="date">2023.08</span>
+							</div>
+							<p class="position">
+								3위 · Udemy Curation · Wanted · 조코딩
+							</p>
+							<ul>
+								<li>
+									프로젝트 목표나 채용 공고에서 필요한 기술
+									역량을 분석하고 맞춤형 강의 커리큘럼을
+									제공하는 서비스 개발
+								</li>
+								<li>
+									OpenAI API와 자체 탐색/랭킹 알고리즘으로
+									학습 콘텐츠를 선정하고 full stack 웹
+									서비스로 구현
+								</li>
+							</ul>
+							<a
+								class="project-link"
+								href="https://github.com/sweet-muffin/skillink"
+								>github.com/sweet-muffin/skillink</a
+							>
+						</article>
+					</section>
+				</div>
+				<footer class="page-footer">
+					<span>이예진 · 이력서</span>
+					<span>3 / 4</span>
+				</footer>
+			</div>
+			<div class="cv-page standard-page standard-page-4">
+				<div class="page-content">
+					<header class="running-header">
+						<span>이예진 · Yejin Lee</span>
+						<span>수상 · 장학금</span>
+					</header>
+					<section aria-labelledby="awards-continued">
+						<h2 id="awards-continued">수상</h2>
+
+						<article class="award-entry">
+							<div class="entry-heading">
+								<h3>
+									소프트웨어학과/컴퓨터공학과 연구논문·작품
+									발표회
+								</h3>
+								<span class="date">2023.05</span>
+							</div>
+							<p class="position">
+								우수발표상 · 성균관대학교 소프트웨어융합대학
+							</p>
+							<ul>
+								<li>
+									회의 음성을 텍스트로 변환하고, 자동 요약과
+									회의 내용 기반 질의응답을 통합한 웹 서비스
+									개발
+								</li>
+								<li>
+									회의 데이터 저장/검색 기능을 구현하여 필요한
+									회의 정보를 탐색 및 확인할 수 있도록 구성
+								</li>
+							</ul>
+							<a
+								class="project-link"
+								href="https://github.com/skku-skku/Record-summary-qa-system"
+								>github.com/skku-skku/Record-summary-qa-system</a
+							>
+						</article>
+						<article class="award-entry">
+							<div class="entry-heading">
+								<h3>제4회 대학생 AI × BOOKATHON</h3>
+								<span class="date">2023.01</span>
+							</div>
+							<p class="position">
+								장려상 (15개 팀 중 4위) · 성균관대학교 ·
+								산학연기술혁신공유협회
+							</p>
+							<ul>
+								<li>
+									한국어 데이터 수집 및 전처리와 KoGPT2
+									Fine-tuning 및 Transfer-learning 수행
+								</li>
+								<li>
+									수필의 문단 구조와 내용 일관성을 고려한 생성
+									전략을 설계하고, Top-p Sampling 및 TF-IDF
+									기반 문장 유사도 분석을 활용하여 생성 결과
+									개선
+								</li>
+							</ul>
+							<a
+								class="project-link"
+								href="https://github.com/leeyejin1231/Bookathon_4th_Jagga"
+								>github.com/leeyejin1231/Bookathon_4th_Jagga</a
+							>
+						</article>
+						<article class="award-entry">
+							<div class="entry-heading">
+								<h3>제1회 구름톤 (9oormthon)</h3>
+								<span class="date">2022.08</span>
+							</div>
+							<p class="position">최우수상 · 카카오 · 구름</p>
+							<ul>
+								<li>
+									관광객 위치를 기반으로 제주 농장의 비상품
+									감귤 나눔을 연결하는 서비스 개발
+								</li>
+							</ul>
+							<a
+								class="project-link"
+								href="https://github.com/99ulling/99ulling"
+								>github.com/99ulling/99ulling</a
+							>
+						</article>
+						<article class="award-entry">
+							<div class="entry-heading">
+								<h3>오픈소스 SW 개발 우수학생</h3>
+								<span class="date">2022, 2023</span>
+							</div>
+							<p class="position">
+								장려상 · 성균관대학교 소프트웨어융합대학
+							</p>
+							<ul>
+								<li>
+									교내 오픈소스 소프트웨어 개발 우수학생으로
+									2개 연도 수상
+								</li>
+							</ul>
+						</article>
+					</section>
+					<section aria-labelledby="fellowship">
+						<h2 id="fellowship">장학금</h2>
+						<article class="entry">
+							<div class="entry-heading">
+								<h3>Academic Research Fellowship 장학금</h3>
+								<span class="date">2023.08, 2024.02</span>
+							</div>
+							<p>대학원생 아이디어 이큐베이팅 지원 사업</p>
+						</article>
+					</section>
+				</div>
+				<footer class="page-footer">
+					<span>이예진 · 이력서</span>
+					<span>4 / 4</span>
+				</footer>
+			</div>
+		</main>
+	</body>
 </html>
