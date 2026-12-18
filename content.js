@@ -15,6 +15,16 @@ function researchTopicMarkup(tags = false) {
 }
 const publications = [
 	{
+		title: "Adaptive Steering and Remasking for Safe Generation in Diffusion Language Models",
+		authors: "<strong>Yejin Lee</strong>, Ungsik Kim, Yo-Sub Han",
+		venue: "ICLR",
+		year: "2027",
+		status: "published",
+		url: "https://arxiv.org/abs/2605.13043",
+		pdf: "https://arxiv.org/pdf/2605.13043",
+		code: "https://github.com/leeyejin1231/DLM_Steering",
+	},
+	{
 		title: "CRaFT: Circuit-Guided Refusal Feature Selection via Cross-Layer Transcoders",
 		authors:
 			"Su-Hyeon Kim, Hyundong Jin, <strong>Yejin Lee</strong>, Yo-Sub Han",
@@ -52,15 +62,6 @@ const publications = [
 		status: "under-review",
 		url: "https://arxiv.org/abs/2610.26040",
 		pdf: "https://arxiv.org/pdf/2610.26040",
-	},
-	{
-		title: "Adaptive Steering and Remasking for Safe Generation in Diffusion Language Models",
-		authors: "<strong>Yejin Lee</strong>, Ungsik Kim, Yo-Sub Han",
-		venue: "arXiv",
-		year: "2026",
-		status: "under-review",
-		url: "https://arxiv.org/abs/2605.13043",
-		pdf: "https://arxiv.org/pdf/2605.13043",
 	},
 	{
 		title: "How Does the Thinking Step Influence Model Safety? An Entropy-based Safety Reminder for LRMs",
@@ -209,7 +210,7 @@ function papers(status) {
 							encodeURIComponent(p.title);
 					const label =
 						p.linkLabel || (p.url ? "arXiv" : "Google Scholar");
-					return `<article class="publication"><div class="venue"><strong>${p.venue}</strong>${p.year}</div><div><h4><a href="${url}" target="_blank" rel="noopener noreferrer">${p.title}</a></h4><p class="authors">${p.authors}</p><div class="paper-links"><a class="paper-link" href="${url}" target="_blank" rel="noopener noreferrer" aria-label="View ${p.title} on ${label}">${label} ↗</a>${p.pdf ? `<a class="paper-link" href="${p.pdf}" target="_blank" rel="noopener noreferrer" aria-label="Read PDF of ${p.title}">PDF ↗</a>` : ""}</div></div></article>`;
+					return `<article class="publication"><div class="venue"><strong>${p.venue}</strong>${p.year}</div><div><h4><a href="${url}" target="_blank" rel="noopener noreferrer">${p.title}</a></h4><p class="authors">${p.authors}</p><div class="paper-links"><a class="paper-link" href="${url}" target="_blank" rel="noopener noreferrer" aria-label="View ${p.title} on ${label}">${label} ↗</a>${p.pdf ? `<a class="paper-link" href="${p.pdf}" target="_blank" rel="noopener noreferrer" aria-label="Read PDF of ${p.title}">PDF ↗</a>` : ""}${p.code ? `<a class="paper-link" href="${p.code}" target="_blank" rel="noopener noreferrer" aria-label="View code for ${p.title}">Code ↗</a>` : ""}</div></div></article>`;
 				})
 				.join("")}</div>`;
 		})

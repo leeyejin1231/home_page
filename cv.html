@@ -17,7 +17,7 @@
 			<a href="index.html">← 홈페이지로</a>
 			<div>
 				<a
-					href="assets/Yejin_Lee_CV.pdf?v=20261216-education"
+					href="assets/Yejin_Lee_CV.pdf?v=20261218-published-clean"
 					download="Yejin_Lee_CV.pdf"
 					>PDF 다운로드 ↓</a
 				>
@@ -114,6 +114,86 @@
 						<article class="paper">
 							<h3>
 								<span class="paper-id">[P1]</span>
+								<a href="https://arxiv.org/abs/2605.13043"
+									>Adaptive Steering and Remasking for Safe
+									Generation in Diffusion Language Models</a
+								>
+							</h3>
+							<p class="authors">
+								<strong>Yejin Lee</strong>, Ungsik Kim, Yo-Sub
+								Han
+							</p>
+							<p class="paper-meta">
+								ICLR 2027 · 제1저자 ·
+								<a href="https://github.com/leeyejin1231/DLM_Steering">연구 코드 ↗</a>
+							</p>
+							<ul>
+								<li>
+									반복적 Denoising 중 유해 콘텐츠가 생성되거나
+									후속 단계에 남아 전파되는 Diffusion Language
+									Model의 안전성 취약점 분석
+								</li>
+								<li>
+									생성 상태에 따라 개입 강도를 조절하는
+									Adaptive Safety Steering과 위험 구간을
+									선택적으로 수정하는 Safety-Aware Remasking
+									제안. 초기 응답 탐지 후 생성 토큰과 조건
+									입력 일부를 재마스킹하여 재생성
+								</li>
+								<li>
+									모델 파라미터 변경 없이 추론 시점에
+									개입하고, LLaDA/Dream 모델에서 Jailbreak
+									방어 성능과 정상 응답 품질을 함께 평가
+								</li>
+							</ul>
+						</article>
+						<article class="paper">
+							<h3>
+								<span class="paper-id">[P2]</span>
+								<a href="https://arxiv.org/abs/2604.01604"
+									>CRaFT: Circuit-Guided Refusal Feature
+									Selection via Cross-Layer Transcoders</a
+								>
+							</h3>
+							<p class="authors">
+								Su-Hyeon Kim, Hyundong Jin,
+								<strong>Yejin Lee</strong>, Yo-Sub Han
+							</p>
+							<p class="paper-meta">AAAI 2027 · 공동저자</p>
+							<ul>
+								<li>
+									유해 요청 거부에 관여하는 내부 Feature 간
+									인과적 관계를 분석하고, Cross-Layer
+									Transcoder로 모델 계산을 Sparse Feature
+									Circuit으로 표현
+								</li>
+								<li>
+									Activation 크기 대신 Feature 간 영향력과
+									출력 기여도로 핵심 Refusal Feature를
+									선택하는 CRaFT 제안. 선택된 Feature에 대한
+									개입으로 안전성 메커니즘과 Jailbreak 취약성
+									분석
+								</li>
+							</ul>
+						</article>
+					</section>
+				</div>
+				<footer class="page-footer">
+					<span>이예진 · 이력서</span>
+					<span>1 / 4</span>
+				</footer>
+			</div>
+			<div class="cv-page standard-page standard-page-2">
+				<div class="page-content">
+					<header class="running-header">
+						<span>이예진 · Yejin Lee</span>
+						<span>연구 실적</span>
+					</header>
+					<section aria-labelledby="published-continued">
+<h2 id="published-continued">국제학회 게재 논문<span>계속</span></h2>
+						<article class="paper">
+							<h3>
+								<span class="paper-id">[P3]</span>
 								<a
 									href="https://aclanthology.org/2026.acl-long.2104/"
 									>RV-HATE: Reinforced Multi-Module Voting for
@@ -125,8 +205,7 @@
 								Han
 							</p>
 							<p class="paper-meta">
-								ACL 2026 · Main Conference (Long Paper) ·
-								제1저자 ·
+								ACL 2026 · 제1저자 ·
 								<a
 									href="https://github.com/leeyejin1231/RV-HATE"
 									>연구 코드 ↗</a
@@ -153,7 +232,7 @@
 						</article>
 						<article class="paper">
 							<h3>
-								<span class="paper-id">[P2]</span>
+								<span class="paper-id">[P4]</span>
 								<a
 									href="https://aclanthology.org/2025.emnlp-main.1469/"
 									>AmpleHate: Amplifying the Attention for
@@ -165,7 +244,7 @@
 								Hyeseon An, Yo-Sub Han
 							</p>
 							<p class="paper-meta">
-								EMNLP 2025 · Main Conference · 제1저자 ·
+								EMNLP 2025 · 제1저자 ·
 								<a
 									href="https://github.com/leeyejin1231/AmpleHate"
 									>연구 코드 ↗</a
@@ -189,50 +268,6 @@
 							</ul>
 						</article>
 					</section>
-				</div>
-				<footer class="page-footer">
-					<span>이예진 · 이력서</span>
-					<span>1 / 4</span>
-				</footer>
-			</div>
-			<div class="cv-page standard-page standard-page-2">
-				<div class="page-content">
-					<header class="running-header">
-						<span>이예진 · Yejin Lee</span>
-						<span>연구 실적</span>
-					</header>
-					<section aria-labelledby="published-continued">
-<h2 id="published-continued">국제학회 게재 논문<span>계속</span></h2>
-<article class="paper">
-							<h3>
-								<span class="paper-id">[P3]</span>
-								<a href="https://arxiv.org/abs/2604.01604"
-									>CRaFT: Circuit-Guided Refusal Feature
-									Selection via Cross-Layer Transcoders</a
-								>
-							</h3>
-							<p class="authors">
-								Su-Hyeon Kim, Hyundong Jin,
-								<strong>Yejin Lee</strong>, Yo-Sub Han
-							</p>
-							<p class="paper-meta">AAAI 2027 · 공동저자 · arXiv:2604.01604</p>
-							<ul>
-								<li>
-									유해 요청 거부에 관여하는 내부 Feature 간
-									인과적 관계를 분석하고, Cross-Layer
-									Transcoder로 모델 계산을 Sparse Feature
-									Circuit으로 표현
-								</li>
-								<li>
-									Activation 크기 대신 Feature 간 영향력과
-									출력 기여도로 핵심 Refusal Feature를
-									선택하는 CRaFT 제안. 선택된 Feature에 대한
-									개입으로 안전성 메커니즘과 Jailbreak 취약성
-									분석
-								</li>
-							</ul>
-						</article>
-</section>
 <section aria-labelledby="under-review">
 						<h2 id="under-review">
 							심사 중 논문<span>Under Review</span>
@@ -272,45 +307,11 @@
 								</li>
 							</ul>
 						</article>
-						<article class="paper">
-							<h3>
-								<span class="paper-id">[S2]</span>
-								<a href="https://arxiv.org/abs/2605.13043"
-									>Adaptive Steering and Remasking for Safe
-									Generation in Diffusion Language Models</a
-								>
-							</h3>
-							<p class="authors">
-								<strong>Yejin Lee</strong>, Ungsik Kim, Yo-Sub
-								Han
-							</p>
-							<p class="paper-meta">
-								심사 중 · 2026 · 제1저자 · arXiv:2605.13043
-							</p>
-							<ul>
-								<li>
-									반복적 Denoising 중 유해 콘텐츠가 생성되거나
-									후속 단계에 남아 전파되는 Diffusion Language
-									Model의 안전성 취약점 분석
-								</li>
-								<li>
-									생성 상태에 따라 개입 강도를 조절하는
-									Adaptive Safety Steering과 위험 구간을
-									선택적으로 수정하는 Safety-Aware Remasking
-									제안. 초기 응답 탐지 후 생성 토큰과 조건
-									입력 일부를 재마스킹하여 재생성
-								</li>
-								<li>
-									모델 파라미터 변경 없이 추론 시점에
-									개입하고, LLaDA/Dream 모델에서 Jailbreak
-									방어 성능과 정상 응답 품질을 함께 평가
-								</li>
-							</ul>
-						</article>
+						
 						
 						<article class="paper">
 							<h3>
-								<span class="paper-id">[S3]</span>
+								<span class="paper-id">[S2]</span>
 								<a href="https://arxiv.org/abs/2601.03662"
 									>How Does the Thinking Step Influence Model
 									Safety? An Entropy-based Safety Reminder for
@@ -341,7 +342,7 @@
 						</article>
 						<article class="paper">
 							<h3>
-								<span class="paper-id">[S4]</span>
+								<span class="paper-id">[S3]</span>
 								<a href="https://arxiv.org/abs/2510.10961"
 									>A Unified Benchmark for Detecting, Recovering and Detoxifying Obfuscated Korean Toxicity</a
 								>
